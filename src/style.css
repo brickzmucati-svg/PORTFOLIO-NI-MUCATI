@@ -1,0 +1,85 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f7f0;
+  color: #245438;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+p {
+  font-size: 18px;
+}
+
+.NavigationBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 20px 40px;
+  background-color: #f4f7ef;
+}
+
+.NavigationBar h2 {
+  color: #24543b;
+  margin: 0;
+  font-size: 22px;
+}
+
+.NavigationLinks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.NavigationLinks a {
+  text-decoration: none;
+  color: #24543b;
+  font-weight: 500;
+}
+
+.Mucati {
+  background-color: #eaf0e5;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.Mucati h1 {
+  font-size: 48px;
+}
+
+.Mucati h2 {
+  color: #55745c;
+}
+
+.Mucati p {
+  line-height: 1.8;
+}
+
+.ProfilePicture {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #245438;
+  margin-bottom: 20px;
+}
+
+.Button {
+  display: inline-block;
+  background-color: #245438;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 15px;
+}
