@@ -172,3 +172,49 @@ p {
 .SkillCard:hover {
   transform: translateY(-5px);
 }
+
+.HobbiesSection {
+  padding: 60px 50px;
+  text-align: center;
+}
+
+.HobbiesSection h2 {
+  color: #24543b;
+  margin-bottom: 35px;
+}
+
+.HobbiesSection h3 {
+  color: #24543b;
+  margin: 35px 0 20px;
+}
+
+.HobbyCards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.HobbyCard {
+  background-color: #f4f7ef;
+  width: 220px;
+  padding: 15px;
+  border-radius: 10px;
+  transition: transform 0.2s ease;
+}
+
+.HobbyCard img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.HobbyCard h4 {
+  color: #24543b;
+  margin-top: 12px;
+}
+
+.HobbyCard:hover {
+  transform: translateY(-5px);
+}
