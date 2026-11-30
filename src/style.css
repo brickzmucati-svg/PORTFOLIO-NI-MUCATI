@@ -261,3 +261,16 @@ p {
 .ContactLinks a:hover {
   transform: translateY(-5px);
 }
+
+.Footer {
+  background-color: #24543b;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.Footer p {
+  margin: 0;
+  font-size: 14px;
+}

@@ -214,5 +214,9 @@
         </a>
       </div>
     </section>
+
+    <footer class="Footer">
+      <p>Brickz Aloysius R. Mucati | My First Portfolio Project</p>
+    </footer>
   </div>
 </template>
