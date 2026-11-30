@@ -74,5 +74,35 @@
         </div>
       </div>
     </section>
+
+    <section id="skills" class="SkillsSection">
+      <h2>My Skills</h2>
+
+      <div class="SkillsCards">
+        <div class="SkillCard">
+          <h3>HTML</h3>
+        </div>
+
+        <div class="SkillCard">
+          <h3>CSS</h3>
+        </div>
+
+        <div class="SkillCard">
+          <h3>MySQL</h3>
+        </div>
+
+        <div class="SkillCard">
+          <h3>C++</h3>
+        </div>
+
+        <div class="SkillCard">
+          <h3>Java</h3>
+        </div>
+
+        <div class="SkillCard">
+          <h3>C#</h3>
+        </div>
+      </div>
+    </section>
   </div>
 </template>
