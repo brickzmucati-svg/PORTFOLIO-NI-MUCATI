@@ -274,3 +274,72 @@ p {
   margin: 0;
   font-size: 14px;
 }
+
+@media (max-width: 768px) {
+  .NavigationBar {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .NavigationLinks {
+    gap: 12px;
+  }
+
+  .Mucati {
+    padding: 60px 20px;
+  }
+
+  .Mucati h1 {
+    font-size: 36px;
+  }
+
+  .AboutSection,
+  .interests-section,
+  .HobbiesSection {
+    padding: 40px 20px;
+  }
+
+  .SkillsCards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .HobbyCard {
+    width: 180px;
+  }
+}
+
+@media (max-width: 480px) {
+  .NavigationBar h2 {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .NavigationLinks {
+    gap: 10px;
+  }
+
+  .NavigationLinks a {
+    font-size: 14px;
+  }
+
+  .Mucati h1 {
+    font-size: 30px;
+  }
+
+  .Mucati h2 {
+    font-size: 22px;
+  }
+
+  .Mucati p {
+    font-size: 16px;
+  }
+
+  .SkillsCards {
+    grid-template-columns: 1fr;
+  }
+
+  .HobbyCard {
+    width: 100%;
+    max-width: 280px;
+  }
+}
