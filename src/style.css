@@ -218,3 +218,46 @@ p {
 .HobbyCard:hover {
   transform: translateY(-5px);
 }
+
+.ContactSection {
+  padding: 60px 30px;
+  text-align: center;
+  background-color: #f4f7ef;
+}
+
+.ContactSection h2 {
+  color: #24543b;
+  margin-bottom: 15px;
+}
+
+.ContactSection p {
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.ContactLinks {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.ContactLinks a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #24543b;
+  font-weight: 500;
+  transition: transform 0.2s ease;
+}
+
+.ContactLinks img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.ContactLinks a:hover {
+  transform: translateY(-5px);
+}

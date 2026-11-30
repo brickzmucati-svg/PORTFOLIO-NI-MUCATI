@@ -180,5 +180,39 @@
         </div>
       </div>
     </section>
+
+    <section id="contact" class="ContactSection">
+      <h2>Contact Me</h2>
+      <p>You can find me on these platforms.</p>
+
+      <div class="ContactLinks">
+        <a
+          href="https://www.facebook.com/brickz.mucati"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="/Facebook.jpeg" alt="Facebook" />
+          <span>Facebook</span>
+        </a>
+
+        <a
+          href="https://www.instagram.com/rickz.lys/?hl=en"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="/Instagram.jpeg" alt="Instagram" />
+          <span>Instagram</span>
+        </a>
+
+        <a
+          href="https://discord.com/users/1365229398357446657"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="/Discord.jpg" alt="Discord" />
+          <span>Discord</span>
+        </a>
+      </div>
+    </section>
   </div>
 </template>
