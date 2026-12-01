@@ -1,7 +1,11 @@
-<script setup></script>
+<script setup>
+import { ref } from "vue";
+
+const isDark = ref(false);
+</script>
 
 <template>
-  <div class="portfolio">
+  <div class="Portfolio" :class="{ DarkMode: isDark }">
     <nav class="NavigationBar">
       <h2>Brickz Aloysius R. Mucati</h2>
 
@@ -12,6 +16,16 @@
         <a href="#hobbies">Hobbies</a>
         <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
+        <button
+          class="ThemeToggle"
+          :class="{ active: isDark }"
+          @click="isDark = !isDark"
+          aria-label="Toggle dark mode"
+        >
+          <span class="ToggleIcon">
+            {{ isDark ? "⏾" : "☀︎" }}
+          </span>
+        </button>
       </div>
     </nav>
 

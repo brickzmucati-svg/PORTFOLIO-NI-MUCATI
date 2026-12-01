@@ -275,6 +275,85 @@ p {
   font-size: 14px;
 }
 
+.ThemeToggle {
+  width: 60px;
+  height: 32px;
+  border: none;
+  border-radius: 50px;
+  background-color: #b5c9b8;
+  padding: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  transition: background-color 0.3s ease;
+}
+
+.ThemeToggle.active {
+  background-color: #24543b;
+  justify-content: flex-end;
+}
+
+.ToggleIcon {
+  width: 24px;
+  height: 24px;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+}
+
+.Portfolio {
+  background-color: #f4f7ef;
+  color: #24543b;
+  min-height: 100vh;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.Portfolio.DarkMode {
+  background-color: #121a14;
+  color: #e5e5e5;
+}
+
+.Portfolio.DarkMode .NavigationBar {
+  background-color: #1c2b20;
+}
+
+.Portfolio.DarkMode .Mucati,
+.Portfolio.DarkMode .InterestsSection,
+.Portfolio.DarkMode .AboutSection,
+.Portfolio.DarkMode .SkillsSection,
+.Portfolio.DarkMode .HobbiesSection,
+.Portfolio.DarkMode .ContactSection {
+  background-color: #17231a;
+}
+
+.Portfolio.DarkMode .InterestCard,
+.Portfolio.DarkMode .HobbyCard,
+.Portfolio.DarkMode .SkillCard {
+  background-color: #243629;
+}
+
+.Portfolio.DarkMode h1,
+.Portfolio.DarkMode h2,
+.Portfolio.DarkMode h3,
+.Portfolio.DarkMode h4,
+.Portfolio.DarkMode p {
+  color: #e5e5e5;
+}
+
+.Portfolio.DarkMode .NavigationLinks a {
+  color: #b7e4c7;
+}
+
+.Portfolio.DarkMode .ContactLinks a {
+  color: #e5e5e5;
+}
+
 @media (max-width: 768px) {
   .NavigationBar {
     flex-direction: column;
